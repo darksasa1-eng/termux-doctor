@@ -1,0 +1,33 @@
+name: Bug report
+description: Report a reproducible diagnostic or CLI problem
+title: "Bug: "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Termux Doctor version
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Android version and Termux installation source
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Sanitized diagnostic output
+      description: Review output before sharing. Do not include tokens, credentials, private paths, or personal data.

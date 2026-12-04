@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "termux-doctor"
+version = "0.1.0"
+description = "Read-only Termux diagnostics with private reports and approval-gated fixes"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Sasa Dev"}]
+keywords = ["termux", "android", "diagnostics", "troubleshooting", "cli", "developer-tools"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: Android",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: System :: Diagnostics",
+]
+dependencies = []
+
+[project.scripts]
+termux-doctor = "termux_doctor.cli:entrypoint"
+
+[project.urls]
+Homepage = "https://github.com/darksasa1-eng/termux-doctor"
+Documentation = "https://github.com/darksasa1-eng/termux-doctor#readme"
+Issues = "https://github.com/darksasa1-eng/termux-doctor/issues"
+Source = "https://github.com/darksasa1-eng/termux-doctor"
+
+[tool.setuptools.packages.find]
+include = ["termux_doctor*"]
